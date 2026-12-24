@@ -22,4 +22,8 @@ Une collection de protocoles de cuisine lente, traités avec le sérieux d’un 
 - [Pot-au-feu](https://github.com/francois-vallin/pot-au-feu) — bouillon limpide et extraction maîtrisée.
 - [Coq au vin](https://github.com/francois-vallin/coq-au-vin) — braisage lent et réduction de précision.
 
+- [Civet de sanglier](https://github.com/francois-vallin/civet-de-sanglier) — marinade au vin rouge et cuisson lente au bois ou au charbon.
+- [Civet de chevreuil](https://github.com/francois-vallin/civet-de-chevreuil) — gibier mijoté, aromates et champignons.
+- [Cuisine commune](https://github.com/francois-vallin/cuisine-commune) — bibliothèque de techniques culinaires et moteur de génération des recettes par inclusions Markdown.
+
 > La technique a du sens lorsqu’elle aide quelqu’un, concrètement.
