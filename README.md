@@ -1,6 +1,6 @@
 # Bonjour, je suis François 👋
 
-Je suis un développeur passionné par les outils qui rendent vraiment service.
+Je suis un développeur très amateur passionné par les outils qui rendent vraiment service.
 
 Je crée des solutions sur mesure lorsque les outils existants manquent, coûtent trop cher ou ne répondent pas à une personne et à une situation précises.
 
